@@ -1,5 +1,5 @@
 # Status
-Last updated: 2026-10-27
+Last updated: 2026-11-02
 
 ## Current focus
 Working title **hwfl** remains provisional (rename next). User book is
@@ -9,14 +9,13 @@ Working title **hwfl** remains provisional (rename next). User book is
 Language + durable interpreter (library + CLI). See [idea.md](idea.md).
 
 ## Done recently
+- **llm-simple 0.4.1.0** — dependency `^>=0.4.1.0` from Hackage;
+  abort/stream/sandbox behaviour fixes only (no adapter changes)
 - **llm-simple 0.4.0.1** — dependency `^>=0.4.0.1` from Hackage;
-  dangling-symlink sandbox fix only (no adapter changes); suite builds
+  dangling-symlink sandbox fix only (no adapter changes)
 - **llm-simple 0.4** — dependency `^>=0.4.0.0` from Hackage; new
   `ResponseBlocked` mapped to `OtherProviderError`; dropped
   `ToolLoopExceeded` from the adapter; suite green on Hackage 0.4
-- **llm-simple 0.3** — dependency `^>=0.3.0.0` from Hackage;
-  `StreamAttemptReset` → `DeltaAttemptReset` + obs `attempt_reset`;
-  fixture `LLMGateway` image fields; suite green on Hackage 0.3
 - **CI** — GitHub Actions `cabal test` on GHC 9.6 / Ubuntu; mock LLM
   only. macOS runner deferred
 - **User manual** — author book under `manual/`
