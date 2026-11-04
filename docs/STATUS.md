@@ -1,5 +1,5 @@
 # Status
-Last updated: 2026-11-03
+Last updated: 2026-11-04
 
 ## Current focus
 Working title **hwfl** remains provisional (rename next). User book is
@@ -9,12 +9,12 @@ Working title **hwfl** remains provisional (rename next). User book is
 Language + durable interpreter (library + CLI). See [idea.md](idea.md).
 
 ## Done recently
+- **llm-simple 0.4.3.0** — dependency `^>=0.4.3.0` from Hackage;
+  generate/stream/fs/schema fixes only (no adapter changes)
 - **llm-simple 0.4.2.0** — dependency `^>=0.4.2.0` from Hackage;
   generate/catalog/agent/fs fixes only (no adapter changes)
 - **llm-simple 0.4.1.0** — dependency `^>=0.4.1.0` from Hackage;
   abort/stream/sandbox behaviour fixes only (no adapter changes)
-- **llm-simple 0.4.0.1** — dependency `^>=0.4.0.1` from Hackage;
-  dangling-symlink sandbox fix only (no adapter changes)
 - **llm-simple 0.4** — dependency `^>=0.4.0.0` from Hackage; new
   `ResponseBlocked` mapped to `OtherProviderError`; dropped
   `ToolLoopExceeded` from the adapter; suite green on Hackage 0.4
